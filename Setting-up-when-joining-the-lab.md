@@ -1,0 +1,13 @@
+## Welcome to the Knapen Lab!
+
+Let's get you installed, then. First thing, let's make sure you have a Mac or linux laptop/computer to work with. 
+
+We use Slack for communication within the lab, see [knapenlab.slack.com ](http://knapenlab.slack.com). We also use a Google calendar for all our events, please contact anyone already in the lab for access -  they can share it with you. 
+
+#### Spinoza 
+We're usually at the Spinoza on Tuesday or Thursday, but check the Google calendar mentioned above. 
+For Spinoza related stuff for example building access, scanning operator / safety training, etc, see the [Spinoza Centre Wiki](https://www.spinozacentre.nl/scwiki/index.php/Research_pages).
+
+
+#### Computer stuff
+You're going to want to work with ssh to connect to our own servers and the clusters we work with. For a description of the servers, see an example for the Aeneas server: [https://tknapen.github.io/IT/2016-09-14-aeneas/](https://tknapen.github.io/IT/2016-09-14-aeneas/) - but this information will be moved to this wiki at some point. 
