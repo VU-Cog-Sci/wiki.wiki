@@ -105,16 +105,18 @@ for the right hemisphere.
 # Calculating the flatmap
 Navigate to the surface folder (…/derivatives/freesurfer/subjectNumber/surf/), e.g.
  
-```cd $sub_path
-cd sub-002/surf```
+```
+cd $sub_path
+cd sub-002/surf
+```
  
 Then, run the following command (preferably on Aeneas and in a tmux):
  
-```mris_flatten lh.full.patch.3d lh.full.flat.patch.3d```
+`mris_flatten lh.full.patch.3d lh.full.flat.patch.3d`
  
 for the left hemisphere and:
  
-```mris_flatten lh.full.patch.3d lh.full.flat.patch.3d```
+`mris_flatten lh.full.patch.3d lh.full.flat.patch.3d`
  
 for the right hemisphere.
  
@@ -122,7 +124,7 @@ for the right hemisphere.
 # Check if it worked
 To check if it worked, just load the created flatmap into tksurfer, like:
  
-```tksurfer sub-002 lh inflated -patch lh.full.flat.patch.3d -curv```
+`tksurfer sub-002 lh inflated -patch lh.full.flat.patch.3d -curv`
  
  
  
