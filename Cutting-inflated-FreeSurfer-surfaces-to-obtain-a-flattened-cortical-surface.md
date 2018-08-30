@@ -93,11 +93,11 @@ Click button 4 (cutting a closed line).
 # Saving the cuts
 To save the cuts, Select File->Patch->Save Patch As as with the following name:
             
-            `lh.full.patch.3d`
+`lh.full.patch.3d`
  
 for the left hemisphere and
  
-            `rh.full.patch.3d`
+`rh.full.patch.3d`
  
 for the right hemisphere.
  
