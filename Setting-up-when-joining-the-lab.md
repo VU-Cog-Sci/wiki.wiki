@@ -11,3 +11,4 @@ For Spinoza related stuff for example building access, scanning operator / safet
 
 #### Computer stuff
 You're going to want to work with ssh to connect to our own servers and the clusters we work with. For a description of the servers, see an example for the Aeneas server: [https://tknapen.github.io/IT/2016-09-14-aeneas/](https://tknapen.github.io/IT/2016-09-14-aeneas/) - but this information will be moved to this wiki at some point. 
+Then, we're working towards working with docker to synchronise all our computing across systems. Please see [our docker_images repo](https://github.com/VU-Cog-Sci/docker_images), which is a work in progress.
