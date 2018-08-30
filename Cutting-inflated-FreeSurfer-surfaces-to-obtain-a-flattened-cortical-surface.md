@@ -2,6 +2,8 @@
 In order to avoid writing the whole path to the dataset every time we want to open it, we can save the path as a variable in the terminal. To do this, we first have to open the dotfile .bash_profile. 
 For MAC OS X, this can be done by navigating to the home directory and, then, making all dotfiles visible by pressing SHIFT + COMMAND + DOT. Now, look for the .bash_profile file and open it with a text editor. Alternatively, you can also open `.bash_profile` using the terminal by navigating to it and opening it with a terminal text editor (e.g. nano, vim).
 
+![UI](https://github.com/VU-Cog-Sci/wiki/blob/master/imgs/flatten/image1.png)
+
 Once you opened the file, copy in the absolute path to the freesurfer folder, e.g.:
 
 `export sub_path=/Users/UserName/PathToProject /ProjectName/derivatives/freesurfer`
@@ -23,16 +25,18 @@ The example code above will load the third subject (sub-002), left hemisphere (l
  
 The loaded data should look like this:
 
+![UI](https://github.com/VU-Cog-Sci/wiki/blob/master/imgs/flatten/image1.png)
+
 Also, the tools section should look like this:
 
 Here are the most important buttons for cutting:
-1.     Curvature: Turning curvature on and off (in the image above, curvature is hidden by the brain atlas).
-2.     Turning the brain atlas on and off
-3.     Cutting a line
-4.     Cutting a closed line
-5.     Fill Uncut Area
-6.     Degree of Rotation: With the arrow buttons above, you can rotate the brain in space. The bar to the left can be used to change the degree of rotation per click on the arrow buttons.
-7.     The label shows the name of the brain region that the mouse is hovering over at that moment. We will use the names of brain regions in combination with the brain atlas to locate the cutting points.
+1. Curvature: Turning curvature on and off (in the image above, curvature is hidden by the brain atlas).
+1. Turning the brain atlas on and off
+1. Cutting a line
+1. Cutting a closed line
+1. Fill Uncut Area
+1. Degree of Rotation: With the arrow buttons above, you can rotate the brain in space. The bar to the left can be used to change the degree of rotation per click on the arrow buttons.
+1. The label shows the name of the brain region that the mouse is hovering over at that moment. We will use the names of brain regions in combination with the brain atlas to locate the cutting points.
 
 # Cutting the brain
 We used an example flatmap from [http://gallantlab.org/huth2016/](http://gallantlab.org/huth2016/) as a template for the cutting locations to standardize the output images. We will make six cuts in total. Note that the cuts extend to the outer edge of the medial wall where the lateral surface would begin. There are no cuts on the lateral surface.
