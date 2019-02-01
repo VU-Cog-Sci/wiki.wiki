@@ -116,7 +116,7 @@ Then, run the following command (preferably on Aeneas and in a tmux):
  
 for the left hemisphere and:
  
-`mris_flatten lh.full.patch.3d lh.full.flat.patch.3d`
+`mris_flatten rh.full.patch.3d rh.full.flat.patch.3d`
  
 for the right hemisphere.
  
